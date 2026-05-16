@@ -1,0 +1,14 @@
+{
+  "insulin__RandomForest": 0.35,
+  "insulin__SVM": 0.225,
+  "insulin__XGBoost": 0.375,
+  "oral_diabetes_med__RandomForest": 0.275,
+  "oral_diabetes_med__SVM": 0.225,
+  "oral_diabetes_med__XGBoost": 0.275,
+  "bp_medication__RandomForest": 0.325,
+  "bp_medication__SVM": 0.325,
+  "bp_medication__XGBoost": 0.25,
+  "cholesterol_med__RandomForest": 0.225,
+  "cholesterol_med__SVM": 0.35,
+  "cholesterol_med__XGBoost": 0.175
+}

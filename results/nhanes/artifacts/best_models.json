@@ -1,0 +1,6 @@
+{
+  "insulin": "RandomForest",
+  "oral_diabetes_med": "RandomForest",
+  "bp_medication": "RandomForest",
+  "cholesterol_med": "XGBoost"
+}

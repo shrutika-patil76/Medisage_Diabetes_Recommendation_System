@@ -1,0 +1,10 @@
+{
+  "metformin": "XGBoost",
+  "repaglinide": "RandomForest",
+  "glimepiride": "RandomForest",
+  "glipizide": "XGBoost",
+  "glyburide": "XGBoost",
+  "pioglitazone": "XGBoost",
+  "rosiglitazone": "RandomForest",
+  "insulin": "XGBoost"
+}

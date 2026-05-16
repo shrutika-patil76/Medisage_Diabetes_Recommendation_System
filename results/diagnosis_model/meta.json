@@ -1,0 +1,64 @@
+{
+  "best_model": "RandomForest",
+  "features": [
+    "glucose",
+    "bmi",
+    "age",
+    "blood_pressure",
+    "insulin",
+    "pregnancies",
+    "skin_thickness",
+    "diabetes_pedigree",
+    "glucose_bmi",
+    "glucose_age",
+    "bmi_age",
+    "insulin_glucose",
+    "glucose_high",
+    "glucose_critical",
+    "bmi_obese",
+    "elderly",
+    "high_pedigree",
+    "high_insulin"
+  ],
+  "base_features": [
+    "glucose",
+    "bmi",
+    "age",
+    "blood_pressure",
+    "insulin",
+    "pregnancies",
+    "skin_thickness",
+    "diabetes_pedigree"
+  ],
+  "dataset": "PIMA Indians Diabetes (768 patients)",
+  "test_auc": 0.8144,
+  "test_accuracy": 0.7403,
+  "threshold": 0.4,
+  "all_results": {
+    "XGBoost": {
+      "cv_auc": NaN,
+      "test_auc": 0.7907,
+      "accuracy": 0.7208,
+      "f1": 0.656,
+      "threshold": 0.32
+    },
+    "RandomForest": {
+      "cv_auc": 0.8955,
+      "test_auc": 0.8144,
+      "accuracy": 0.7403,
+      "f1": 0.6875,
+      "threshold": 0.4
+    },
+    "SVM": {
+      "cv_auc": 0.8288,
+      "test_auc": 0.7813,
+      "accuracy": 0.6883,
+      "f1": 0.6842,
+      "threshold": 0.3
+    }
+  },
+  "classes": {
+    "0": "Non-Diabetic",
+    "1": "Diabetic"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "n_patients": 7811,
+  "feature_columns": [
+    "age",
+    "gender",
+    "race",
+    "hba1c",
+    "glucose",
+    "bmi",
+    "weight_kg",
+    "bp_systolic",
+    "bp_diastolic",
+    "total_cholesterol",
+    "hdl",
+    "hba1c_x_glucose",
+    "bmi_x_age",
+    "pulse_pressure"
+  ],
+  "medication_names": [
+    "insulin",
+    "oral_diabetes_med",
+    "bp_medication",
+    "cholesterol_med"
+  ],
+  "dataset": "NHANES 2013-2018",
+  "cycles": [
+    "2013-2014",
+    "2015-2016",
+    "2017-2018"
+  ]
+}
